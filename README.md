@@ -30,7 +30,7 @@ The stopwatch displays elapsed time in MM.SS.FF format, representing minutes, se
 
 The following block diagram illustrates the overall stopwatch design and the connections between the timer, stopwatch counter, button control, and seven-segment display driver.
 
-![Lab 6 - Block Diagram](Lab%206%20-%20Diagram.png)
+![Lab 6 - Block Diagram](https://github.com/jmasangkay/ECE3300-Lab6/blob/main/Diagram/Lab%206%20-%20Diagram.png)
 
 ## Simulation Results
 
